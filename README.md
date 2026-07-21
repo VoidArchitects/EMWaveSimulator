@@ -109,7 +109,8 @@ app/Main.java
 
 ## 📸 Screenshots
 
-(Add screenshots here)
+<img width="1720" height="1205" alt="image" src="https://github.com/user-attachments/assets/a308f0ff-6f1b-49b1-a330-45a257fde33b" />
+<img width="1720" height="1200" alt="image" src="https://github.com/user-attachments/assets/5a0872c2-71bf-49ca-be7a-a3e12562ab64" />
 
 ---
 
