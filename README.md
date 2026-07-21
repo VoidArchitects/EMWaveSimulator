@@ -1,27 +1,28 @@
 # 🌐 Electromagnetic Wave Simulator
 
-A Java Swing-based desktop application that simulates the propagation of an electromagnetic wave. The project visualizes the electric field, magnetic field, and direction of propagation while allowing users to interactively modify wave properties.
+A desktop application built using **Java Swing** that visualizes the propagation of an electromagnetic wave. The simulator demonstrates the relationship between the **Electric Field (E)**, **Magnetic Field (B)**, and the **direction of wave propagation**, while allowing users to interactively modify wave properties in real time.
 
 ---
 
-## 📌 Features
+## ✨ Features
 
-- 🌊 Animated Electromagnetic Wave
-- ⚡ Electric Field (E) Visualization
-- 🧲 Magnetic Field (B) Representation using ⊙ and ⊗ symbols
-- 🎛 Adjustable Amplitude
-- 📈 Adjustable Frequency
-- 🚀 Adjustable Wave Speed
-- ▶ Start Simulation
-- ⏸ Pause Simulation
-- 🔄 Reset Simulation
-- 📊 Live Wave Properties Panel
-- 📖 Physics Legend
-- 🌙 Modern Dark Theme UI
+- 🌊 Real-time electromagnetic wave animation
+- ⚡ Electric Field (E) visualization
+- 🧲 Magnetic Field (B) represented using ⊙ (out of screen) and ⊗ (into screen)
+- 🎛 Adjustable amplitude
+- 📈 Adjustable frequency
+- 🚀 Adjustable propagation speed
+- ▶ Start simulation
+- ⏸ Pause simulation
+- 🔄 Reset simulation
+- 📊 Live wave properties panel
+- 📖 Physics legend
+- 🌙 Modern dark-themed user interface
+- 🖥️ Executable JAR support
 
 ---
 
-## 🛠 Technologies Used
+## 🛠️ Technologies Used
 
 - Java
 - Java Swing
@@ -32,7 +33,7 @@ A Java Swing-based desktop application that simulates the propagation of an elec
 
 ## 📂 Project Structure
 
-```
+```text
 src
 │
 ├── app
@@ -51,33 +52,43 @@ src
 
 ## ⚙️ Physics Behind the Project
 
-This simulator demonstrates the basic properties of an electromagnetic wave.
+This simulator demonstrates the fundamental characteristics of an electromagnetic wave.
 
-- The **Electric Field (E)** oscillates along the **Y-axis**.
-- The **Magnetic Field (B)** oscillates along the **Z-axis**.
-- The wave propagates along the **X-axis**.
-- The electric and magnetic fields remain perpendicular to each other as well as to the direction of propagation.
+- **Electric Field (E)** oscillates along the **Y-axis**
+- **Magnetic Field (B)** oscillates along the **Z-axis**
+- The wave propagates along the **X-axis**
+- The electric and magnetic fields remain mutually perpendicular, and both are perpendicular to the direction of propagation.
 
-The magnetic field is represented using standard physics notation:
+### Magnetic Field Symbols
 
-- ⊙ : Magnetic field coming **out of the screen**
-- ⊗ : Magnetic field going **into the screen**
+| Symbol | Meaning |
+|--------|---------|
+| ⊙ | Magnetic field coming **out of the screen** |
+| ⊗ | Magnetic field going **into the screen** |
 
 ---
 
-## 🚀 How to Run
+## 🚀 Running the Project
+
+### Option 1 — Run the Executable JAR
+
+```bash
+java -jar EMWaveSimulator.jar
+```
+
+### Option 2 — Run from Source
 
 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/EMWaveSimulator.git
+git clone https://github.com/VoidArchitects/EMWaveSimulator.git
 ```
 
-2. Open the project in your preferred Java IDE (IntelliJ IDEA, Eclipse, VS Code, etc.).
+2. Open the project using VS Code, IntelliJ IDEA, Eclipse, or any Java IDE.
 
-3. Compile and run:
+3. Run
 
-```
+```text
 app/Main.java
 ```
 
@@ -86,31 +97,36 @@ app/Main.java
 ## 🎮 Controls
 
 | Control | Function |
-|----------|----------|
-| Amplitude Slider | Changes wave height |
-| Frequency Slider | Changes wavelength |
+|---------|----------|
+| Amplitude Slider | Changes the wave amplitude |
+| Frequency Slider | Changes the wave frequency |
 | Speed Slider | Controls animation speed |
 | Start | Starts or resumes the simulation |
 | Pause | Pauses the simulation |
-| Reset | Resets the wave to its initial state |
+| Reset | Restores the initial state |
 
 ---
 
-## 🎯 Learning Outcomes
+## 🧠 Concepts Demonstrated
 
-- Understanding electromagnetic wave propagation
-- Java Swing GUI development
-- Graphics rendering using Java AWT
-- Event-driven programming
-- Timer-based animation
-- Object-Oriented Programming concepts
+- Electromagnetic Wave Propagation
+- Java Swing GUI Development
+- Java AWT Graphics
+- Timer-Based Animation
+- Event-Driven Programming
+- Object-Oriented Programming (OOP)
 
 ---
 
 ## 📸 Screenshots
 
-<img width="1720" height="1205" alt="image" src="https://github.com/user-attachments/assets/a308f0ff-6f1b-49b1-a330-45a257fde33b" />
-<img width="1720" height="1200" alt="image" src="https://github.com/user-attachments/assets/5a0872c2-71bf-49ca-be7a-a3e12562ab64" />
+### Main Interface
+
+<img width="1720" height="1205" alt="Main Interface" src="https://github.com/user-attachments/assets/a308f0ff-6f1b-49b1-a330-45a257fde33b"/>
+
+### Interactive Controls
+
+<img width="1720" height="1200" alt="Control Panel" src="https://github.com/user-attachments/assets/5a0872c2-71bf-49ca-be7a-a3e12562ab64"/>
 
 ---
 
@@ -118,19 +134,28 @@ app/Main.java
 
 | Name | Contribution |
 |------|--------------|
-| **Krishna Tiwari** | Project Design, Java Development, GUI Design, Wave Animation, Physics Simulation, GitHub Integration |
-| **Teammate Name** | Presentation Preparation, Project Documentation, Testing and Review |
+| **Krishna Tiwari** | Project Design, Software Architecture, Java Development, GUI Design, Animation Logic, Physics Simulation, GitHub Repository |
+| **Kumar Harsh** | Presentation Preparation, Project Documentation, Testing, Review, and Quality Assurance |
 
 ---
 
-## 🔮 Future Improvements
+## 🔮 Future Enhancements
 
-- Three-dimensional electromagnetic wave visualization
-- Adjustable wavelength and phase difference
-- Multiple wave interference simulation
-- Polarization modes
-- Maxwell equation visualization
+- 3D electromagnetic wave visualization
+- Wave polarization modes
+- Wave interference simulation
+- Adjustable wavelength and phase shift
+- Maxwell's Equation visualization
 - Export simulation as GIF or video
+- Sound wave and light wave comparison module
+
+---
+
+## 📚 References
+
+- NCERT Physics Class XII
+- Maxwell's Electromagnetic Wave Theory
+- Oracle Java Swing Documentation
 
 ---
 
@@ -145,3 +170,5 @@ This project was developed for educational purposes as part of a Physics course.
 **Krishna Tiwari**
 
 Bachelor of Technology (Computer Science & Engineering)
+
+⭐ If you found this project interesting, consider giving the repository a star.
