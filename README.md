@@ -136,6 +136,7 @@ app/Main.java
 |------|--------------|
 | **Krishna Tiwari** | Project Design, Software Architecture, Java Development, GUI Design, Animation Logic, Physics Simulation, GitHub Repository |
 | **Kumar Harsh** | Presentation Preparation, Project Documentation, Testing, Review, and Quality Assurance |
+| **Lajami Sinha** | Project Testing, Quality Assurance(QA), Debugging Assistance, UI Review, Screenshot Collection, Repository Review |
 
 ---
 
